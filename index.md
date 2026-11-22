@@ -26,6 +26,9 @@
 -->
 
 {: .novo }
+**22.11.2026.** [Одржавање колоквијума](pismeni-ispiti/info/README.md)
+
+{: .novo }
 **18.11.2026.** [Анкета за пријаву за 1. колоквијум](pismeni-ispiti/info/README.md)
 
 {: .novo }
