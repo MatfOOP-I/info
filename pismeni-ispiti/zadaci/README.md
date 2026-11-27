@@ -2,6 +2,8 @@
 
 Задаци из претходних рокова:
 
+* 2026-2027: [Први колоквијум](./rokovi/oop.2026.2027.klk1.pdf)
+
 * 2024-2025: [Јануар 1](./rokovi/oop.2024.2025.jan1.pdf), [Јануар 2](./rokovi/oop.2024.2025.jan2.pdf), [Јун 1](./rokovi/oop.2024.2025.jun1.pdf)
 
 * 2023-2024: [Пример рока](./rokovi/oop.2023.2024.primerRoka.pdf), [Јануар 1](./rokovi/oop.2023.2024.jan1.pdf), [Јануар 2](./rokovi/oop.2023.2024.jan2.pdf), [Јун 1](./rokovi/oop.2023.2024.jun1.pdf), [Септембар 1](./rokovi/oop.2023.2024.sep1.pdf)

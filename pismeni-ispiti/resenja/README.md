@@ -2,6 +2,8 @@
 
 Решења задатака из претходних година:
 
+* 2026-2027: [Први колоквијум](./rokovi/oop.2026.2027.klk1.zip)
+
 * 2023-2024: [Пример рока](./rokovi/oop.2023.2024.primerRoka.zip)
 
 * 2018-2019: [Тиг](./rokovi/oop.2018.2019.jun1.tig.zip), [Поруке](./rokovi/oop.2018.2019.jun1.poruke.zip), [Процеси](./rokovi/oop.2018.2019.jun2.procesi.zip), [БусПлус](./rokovi/oop.2018.2019.jun2.busplus.zip), [Рели](./rokovi/oop.2018.2019.sept1.reli.zip), [Вешала](./rokovi/oop.2018.2019.sept2.vesala.zip)
