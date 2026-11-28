@@ -7,6 +7,9 @@
 
 [Марија](https://docs.google.com/spreadsheets/d/1OfvaE9hu0bhL_tZimFwibr4gP_jtPB3Cta1m8MzWd-M/edit?usp=sharing) - Јавити се мејлом за увид до 03.12.
 
+
+[Денис](https://docs.google.com/spreadsheets/d/1yBjeAKIwMgl3danQa0ZWCqs_epa7kzSNmclzK-2_OxA/edit?usp=sharing) - Јавити се мејлом за увид до 03.12.
+
 **22.11.2026. – Одржавање колоквијума**
 
 Колоквијум ће се одржати у понедељак, 23.11, на Студенстком тргу са почетком у 12 часова.
