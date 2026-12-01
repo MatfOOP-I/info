@@ -38,7 +38,7 @@ public class Main {
         streamingPlatforma.dodajKorisnika(ana);
         streamingPlatforma.dodajKorisnika(marko);
 
-        System.out.println(streamingPlatforma.prikaziDetalje());
+        System.out.println(streamingPlatforma);
 
         // pretraga zanra
         System.out.print("Unesite zeljeni zanr: ");
